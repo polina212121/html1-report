@@ -12,6 +12,7 @@ font-weight: bold;
 text-align: center;
 }
 td {
+<<<<<<< HEAD
 padding: 8px;
-border: 1px solid black;
+border: 2px dashed gray;
 }
