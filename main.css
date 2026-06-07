@@ -6,3 +6,8 @@ font-size: 32px;
 color: purple;
 text-align: left;
 }
+th {
+background-color: lightgrey;
+font-weight: bold;
+text-align: center;
+}
