@@ -5,3 +5,8 @@ h1 {
 font-size: 32px;
 text-align: center;
 }
+th {
+background-color: lightgrey;
+font-weight: bold;
+text-align: center;
+}
