@@ -2,7 +2,7 @@ body {
 color: crimson;
 }
 h1 {
-font-size: 32px;
+font-size: 40px;
 color: purple;
 text-align: left;
 }
@@ -10,4 +10,8 @@ th {
 background-color: lightgrey;
 font-weight: bold;
 text-align: center;
+}
+td {
+padding: 8px;
+border: 1px solid black;
 }
